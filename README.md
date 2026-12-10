@@ -34,7 +34,7 @@ Create two Excel workbooks in a spreadsheet editor. Start each first worksheet a
 2. Click **Upload** and open the downloaded **output.xlsx**.
 3. Inspect the **Mapped Data** sheet. For the intended mapping, A1 reads **Full Name**, B1 reads **Location**, and row 2 still contains **Alex** and **Pune**.
 
-**Check the column order.** The exporter writes target names in the order returned by Gemini while source values stay in their original columns. It does not align the response by source-column name or check the confidence scores. A reordered or incomplete response can mislabel data. Compare each output header with the value beneath it before using the result.
+**Check the result.** Each suggested label is applied to the column with the matching source name, regardless of suggestion order. Unmatched columns keep their original headers. Unknown headers and ambiguous source mappings return an error. Review the suggested labels for meaning before using the workbook.
 
 ## Reviewing the implementation
 
